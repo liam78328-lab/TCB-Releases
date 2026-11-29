@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "appName": "TCB",
+  "packageName": "tw.siegebot.app",
+  "updateEnabled": false,
+  "versionName": null,
+  "versionCode": 0,
+  "minSupportedVersionCode": 0,
+  "forceUpdate": false,
+  "maintenance": false,
+  "downloadUrl": "",
+  "sha256": "",
+  "releaseNotes": [],
+  "publishedAt": null
+}
